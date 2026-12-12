@@ -1,0 +1,18 @@
+{
+  "name": "base_mean",
+  "rmse": 1708.1911099995814,
+  "fold_rmse": [
+    1679.3753799342185,
+    1724.375800732397,
+    1694.0481327661175,
+    1679.6627510228975,
+    1762.0285863813713
+  ],
+  "fold_std": 31.636138391071135,
+  "metadata": {
+    "method": "training-fold target mean",
+    "seed": 5200,
+    "target_scale": "original USD",
+    "prediction_floor": 0
+  }
+}

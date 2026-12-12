@@ -1,0 +1,69 @@
+{
+  "name": "cat_tweedie_d5",
+  "rmse": 458.66386229033856,
+  "fold_rmse": [
+    450.28788239979707,
+    464.87804767748776,
+    451.58140939209574,
+    468.07020735410185,
+    458.23184992519185
+  ],
+  "fold_std": 7.036841188506172,
+  "metadata": {
+    "config": {
+      "depth": 5,
+      "iterations": 3400,
+      "learning_rate": 0.035,
+      "l2_leaf_reg": 4
+    },
+    "mode": "tweedie",
+    "engineered": true,
+    "seed": 5200,
+    "categorical_features": [
+      "gender",
+      "region",
+      "preferred_category",
+      "device_type",
+      "membership_program",
+      "newsletter_subscriber"
+    ],
+    "folds": [
+      {
+        "fold": 0,
+        "rmse": 450.28788239979707,
+        "best_iteration": 2624,
+        "selected_trees": 2400,
+        "calibration": 1.0
+      },
+      {
+        "fold": 1,
+        "rmse": 464.87804767748776,
+        "best_iteration": 3196,
+        "selected_trees": 2600,
+        "calibration": 1.0
+      },
+      {
+        "fold": 2,
+        "rmse": 451.58140939209574,
+        "best_iteration": 2536,
+        "selected_trees": 2537,
+        "calibration": 1.0
+      },
+      {
+        "fold": 3,
+        "rmse": 468.07020735410185,
+        "best_iteration": 2111,
+        "selected_trees": 2000,
+        "calibration": 1.0
+      },
+      {
+        "fold": 4,
+        "rmse": 458.23184992519185,
+        "best_iteration": 2099,
+        "selected_trees": 2100,
+        "calibration": 1.0
+      }
+    ],
+    "elapsed_seconds": 169.94070601463318
+  }
+}

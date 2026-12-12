@@ -1,0 +1,64 @@
+{
+  "name": "cat_raw_d6",
+  "rmse": 502.6676336353554,
+  "fold_rmse": [
+    495.585588789973,
+    507.96158932655817,
+    488.98275467557,
+    512.9159179473065,
+    507.500565735188
+  ],
+  "fold_std": 8.874808260884814,
+  "metadata": {
+    "config": {
+      "depth": 6,
+      "iterations": 2400,
+      "learning_rate": 0.035,
+      "l2_leaf_reg": 8
+    },
+    "mode": "raw",
+    "engineered": true,
+    "seed": 5200,
+    "categorical_features": [
+      "gender",
+      "region",
+      "preferred_category",
+      "device_type",
+      "membership_program",
+      "newsletter_subscriber"
+    ],
+    "folds": [
+      {
+        "fold": 0,
+        "rmse": 495.585588789973,
+        "best_iteration": 2399,
+        "calibration": 1.0
+      },
+      {
+        "fold": 1,
+        "rmse": 507.96158932655817,
+        "best_iteration": 2399,
+        "calibration": 1.0
+      },
+      {
+        "fold": 2,
+        "rmse": 488.98275467557,
+        "best_iteration": 2325,
+        "calibration": 1.0
+      },
+      {
+        "fold": 3,
+        "rmse": 512.9159179473065,
+        "best_iteration": 2396,
+        "calibration": 1.0
+      },
+      {
+        "fold": 4,
+        "rmse": 507.500565735188,
+        "best_iteration": 2385,
+        "calibration": 1.0
+      }
+    ],
+    "elapsed_seconds": 197.58241319656372
+  }
+}

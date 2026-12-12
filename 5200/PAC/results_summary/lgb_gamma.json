@@ -1,0 +1,56 @@
+{
+  "name": "lgb_gamma",
+  "rmse": 495.54132448082873,
+  "fold_rmse": [
+    470.94480613400424,
+    509.83081217952196,
+    498.9308863648454,
+    504.8604110038876,
+    492.21285019899636
+  ],
+  "fold_std": 13.553004134203086,
+  "metadata": {
+    "config": {
+      "objective": "gamma",
+      "num_leaves": 15,
+      "min_child_samples": 50,
+      "reg_lambda": 10.0
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "iterations": 3092,
+        "correction": 1.0
+      },
+      {
+        "fold": 1,
+        "iterations": 3188,
+        "correction": 1.0
+      },
+      {
+        "fold": 2,
+        "iterations": 1773,
+        "correction": 1.0
+      },
+      {
+        "fold": 3,
+        "iterations": 2869,
+        "correction": 1.0
+      },
+      {
+        "fold": 4,
+        "iterations": 3022,
+        "correction": 1.0
+      }
+    ],
+    "screened_on_fold": 0,
+    "screening_candidates": [
+      "lgb_l2",
+      "lgb_l2_flexible",
+      "lgb_gamma",
+      "lgb_tweedie",
+      "lgb_log"
+    ],
+    "test_aggregation": "mean of five folds"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "name": "parametric_spline_exp",
+  "rmse": 644.2245121882478,
+  "fold_rmse": [
+    629.8576702794995,
+    653.4720406132053,
+    618.3130758770402,
+    653.5016139694104,
+    664.8340383785056
+  ],
+  "fold_std": 17.16904682506671,
+  "metadata": {
+    "class": "MembershipSplineModel",
+    "log_alpha": 100,
+    "exp_alpha": 50,
+    "fold_details": [
+      {
+        "fold": 0,
+        "features": 429,
+        "smear": 1.1778744692688419,
+        "scale": 1.0874627609833871,
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 12570.049504406828,
+            "accepted": true
+          },
+          {
+            "iteration": 1,
+            "objective": 12540.613100158485,
+            "accepted": true
+          },
+          {
+            "iteration": 2,
+            "objective": 12540.201688888426,
+            "accepted": true
+          },
+          {
+            "iteration": 3,
+            "objective": 12540.19294021127,
+            "accepted": true
+          }
+        ],
+        "smear_rmse": 665.1743552794799,
+        "scale_rmse": 648.7395498601649,
+        "exp_rmse": 629.8576702794995,
+        "exp_clip_rmse": 629.857669744305
+      },
+      {
+        "fold": 1,
+        "features": 429,
+        "smear": 1.1782854317093245,
+        "scale": 1.0883107537557797,
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 12384.608495142453,
+            "accepted": true
+          },
+          {
+            "iteration": 1,
+            "objective": 12351.903514140835,
+            "accepted": true
+          },
+          {
+            "iteration": 2,
+            "objective": 12351.413302526269,
+            "accepted": true
+          },
+          {
+            "iteration": 3,
+            "objective": 12351.402942868988,
+            "accepted": true
+          }
+        ],
+        "smear_rmse": 700.7826460073652,
+        "scale_rmse": 680.8715499122533,
+        "exp_rmse": 653.4720406132053,
+        "exp_clip_rmse": 651.6384028105549
+      },
+      {
+        "fold": 2,
+        "features": 429,
+        "smear": 1.1795508145307971,
+        "scale": 1.0880783001932468,
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 12692.527733614803,
+            "accepted": true
+          },
+          {
+            "iteration": 1,
+            "objective": 12656.579104469622,
+            "accepted": true
+          },
+          {
+            "iteration": 2,
+            "objective": 12656.07272559863,
+            "accepted": true
+          },
+          {
+            "iteration": 3,
+            "objective": 12656.06159466101,
+            "accepted": true
+          }
+        ],
+        "smear_rmse": 671.9660070330467,
+        "scale_rmse": 648.4757010274229,
+        "exp_rmse": 618.3130758770402,
+        "exp_clip_rmse": 618.0211554089503
+      },
+      {
+        "fold": 3,
+        "features": 429,
+        "smear": 1.1801742499562042,
+        "scale": 1.085799006320726,
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 12372.50602011066,
+            "accepted": true
+          },
+          {
+            "iteration": 1,
+            "objective": 12342.723331373089,
+            "accepted": true
+          },
+          {
+            "iteration": 2,
+            "objective": 12342.34361546899,
+            "accepted": true
+          },
+          {
+            "iteration": 3,
+            "objective": 12342.336708002409,
+            "accepted": true
+          }
+        ],
+        "smear_rmse": 694.9404017234989,
+        "scale_rmse": 670.906610334593,
+        "exp_rmse": 653.5016139694104,
+        "exp_clip_rmse": 653.5016139694104
+      },
+      {
+        "fold": 4,
+        "features": 429,
+        "smear": 1.1776647992845917,
+        "scale": 1.0893778378415653,
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 12215.728215960227,
+            "accepted": true
+          },
+          {
+            "iteration": 1,
+            "objective": 12186.622759551534,
+            "accepted": true
+          },
+          {
+            "iteration": 2,
+            "objective": 12186.26597249584,
+            "accepted": true
+          },
+          {
+            "iteration": 3,
+            "objective": 12186.25880277961,
+            "accepted": true
+          }
+        ],
+        "smear_rmse": 697.0958772267867,
+        "scale_rmse": 685.5103492414703,
+        "exp_rmse": 664.8340383785056,
+        "exp_clip_rmse": 664.3998639050764
+      }
+    ],
+    "preprocessing": "All medians, spline knots, levels, scaling and calibration fit within each training fold.",
+    "test_prediction": "Mean of five fold-specific models.",
+    "clipping": "Only exp_clip uses each training fold observed target bounds; no test target assumption."
+  }
+}

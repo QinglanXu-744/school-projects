@@ -1,0 +1,27 @@
+[
+  {
+    "name": "lgb_tweedie",
+    "fold0_rmse": 458.6119129636089,
+    "iterations": 1509
+  },
+  {
+    "name": "lgb_gamma",
+    "fold0_rmse": 470.94480613400424,
+    "iterations": 3092
+  },
+  {
+    "name": "lgb_log",
+    "fold0_rmse": 486.4617042130405,
+    "iterations": 2875
+  },
+  {
+    "name": "lgb_l2_flexible",
+    "fold0_rmse": 507.380480259259,
+    "iterations": 784
+  },
+  {
+    "name": "lgb_l2",
+    "fold0_rmse": 509.2106255960049,
+    "iterations": 1389
+  }
+]

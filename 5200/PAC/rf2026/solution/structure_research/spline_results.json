@@ -1,0 +1,110 @@
+[
+  {
+    "kind": "spline",
+    "alpha": 0.01,
+    "features": 120,
+    "rmse": 765.6320185580404,
+    "clipped_rmse": 765.6320185580404,
+    "log_resid_std": 0.7064132578784849,
+    "smear": 1.2002396934417943
+  },
+  {
+    "kind": "spline",
+    "alpha": 1,
+    "features": 120,
+    "rmse": 765.2030884428493,
+    "clipped_rmse": 765.2030884428493,
+    "log_resid_std": 0.7065123258160967,
+    "smear": 1.2002534138591403
+  },
+  {
+    "kind": "spline",
+    "alpha": 10,
+    "features": 120,
+    "rmse": 765.7506541777545,
+    "clipped_rmse": 765.7506541777545,
+    "log_resid_std": 0.7066428555883714,
+    "smear": 1.2002653428547623
+  },
+  {
+    "kind": "spline",
+    "alpha": 100,
+    "features": 120,
+    "rmse": 768.1588340560122,
+    "clipped_rmse": 768.1588340560122,
+    "log_resid_std": 0.7071732653900448,
+    "smear": 1.2004038534552428
+  },
+  {
+    "kind": "spline_member",
+    "alpha": 0.01,
+    "features": 429,
+    "rmse": 674.0256700129511,
+    "clipped_rmse": 673.2974717457255,
+    "log_resid_std": 0.6690992463064517,
+    "smear": 1.1774430860813336
+  },
+  {
+    "kind": "spline_member",
+    "alpha": 1,
+    "features": 429,
+    "rmse": 673.1773295869828,
+    "clipped_rmse": 671.4839074460913,
+    "log_resid_std": 0.6694858517507039,
+    "smear": 1.1774417538184443
+  },
+  {
+    "kind": "spline_member",
+    "alpha": 10,
+    "features": 429,
+    "rmse": 673.9702044547718,
+    "clipped_rmse": 669.83585692449,
+    "log_resid_std": 0.6698207758352445,
+    "smear": 1.1774182829611266
+  },
+  {
+    "kind": "spline_member",
+    "alpha": 100,
+    "features": 429,
+    "rmse": 670.9848421090202,
+    "clipped_rmse": 666.4059530632327,
+    "log_resid_std": 0.6707146457639046,
+    "smear": 1.1775626500385492
+  },
+  {
+    "kind": "spline_member_pairs",
+    "alpha": 0.01,
+    "features": 495,
+    "rmse": 684.518200206576,
+    "clipped_rmse": 680.1918230710032,
+    "log_resid_std": 0.6519771495314426,
+    "smear": 1.1665312065235116
+  },
+  {
+    "kind": "spline_member_pairs",
+    "alpha": 1,
+    "features": 495,
+    "rmse": 679.4153815780815,
+    "clipped_rmse": 676.2716293270071,
+    "log_resid_std": 0.6523639422216985,
+    "smear": 1.1665468780968697
+  },
+  {
+    "kind": "spline_member_pairs",
+    "alpha": 10,
+    "features": 495,
+    "rmse": 676.8200523800803,
+    "clipped_rmse": 672.4058884873828,
+    "log_resid_std": 0.6527343404420789,
+    "smear": 1.1665733930660838
+  },
+  {
+    "kind": "spline_member_pairs",
+    "alpha": 100,
+    "features": 495,
+    "rmse": 670.0274445327894,
+    "clipped_rmse": 665.7254342352617,
+    "log_resid_std": 0.6537903423359022,
+    "smear": 1.1668365693742404
+  }
+]

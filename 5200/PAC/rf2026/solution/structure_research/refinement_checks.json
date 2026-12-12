@@ -1,0 +1,72 @@
+{
+  "alternate_split": {
+    "seed": 2026,
+    "train_rows": 32000,
+    "validation_rows": 8000,
+    "description": "Sensitivity recheck after prior structural exploration; not an untouched holdout.",
+    "scores": {
+      "smear": 720.5232437750935,
+      "scale": 689.6875722586498,
+      "exp": 653.1995707605244,
+      "exp_clip": 652.6162009613685
+    }
+  },
+  "residual_screen": {
+    "fold": 0,
+    "baseline_rmse": 629.8576702794995,
+    "corrected_rmse": 511.89882407300377,
+    "half_correction_rmse": 554.6879958111158,
+    "best_iteration": 1399,
+    "description": "One fold only; early stopping uses this validation fold. Requires all-fold verification before selection.",
+    "top_importance": [
+      [
+        "recency_in_order_intervals",
+        12.697747549501134
+      ],
+      [
+        "device_type",
+        11.749015372134357
+      ],
+      [
+        "parametric_log_prediction",
+        10.974564186477405
+      ],
+      [
+        "preferred_category",
+        10.853623725018796
+      ],
+      [
+        "parametric_prediction",
+        10.5725282794823
+      ],
+      [
+        "spend_proxy",
+        10.454770362024622
+      ],
+      [
+        "region",
+        3.9620059141288184
+      ],
+      [
+        "membership_program",
+        3.839345115424638
+      ],
+      [
+        "recency_days",
+        2.8517696970922235
+      ],
+      [
+        "log1p_recency_days",
+        2.378158876867096
+      ],
+      [
+        "log1p_purchase_frequency",
+        2.0888228878140818
+      ],
+      [
+        "purchase_frequency",
+        2.039278944185344
+      ]
+    ]
+  }
+}

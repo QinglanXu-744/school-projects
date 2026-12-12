@@ -1,0 +1,29 @@
+{
+  "weights": {
+    "cat_tweedie_d5": 1.0
+  },
+  "oof_rmse": 457.44660075432535,
+  "fold_rmse": [
+    447.30955345504196,
+    463.4211551519689,
+    450.61574671992616,
+    467.34622747174507,
+    458.23019491285453
+  ],
+  "fold_std": 7.53276826077213,
+  "validation_seed": 5200,
+  "validation": "5-fold target-decile-stratified shuffled cross-validation",
+  "test_aggregation": "weighted mean of five-fold model means",
+  "prediction_postprocessing": "nonnegative floor; training-derived upper cap",
+  "upper_clip": 19999.99,
+  "fold_upper_clip": [
+    19999.99,
+    19999.99,
+    19999.99,
+    19999.99,
+    19999.99
+  ],
+  "uncapped_oof_rmse": 458.66386229033856,
+  "weight_search": "15 nonnegative combinations at increments of 0.25",
+  "score_limitation": "OOF scores used for model and weight selection; not an untouched test score."
+}

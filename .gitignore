@@ -1,0 +1,42 @@
+# Python and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.matplotlib/
+*.log
+.DS_Store
+~$*
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+token*.json
+
+# Course-only input files and customer-level outputs
+**/rf2026/*.csv
+**/submissions_*/
+**/solution/results/
+**/solution/models/
+**/pac_generated/
+**/pac_notebook_outputs/
+submission*.csv
+analysis_data.csv
+scoring_data.csv
+oof_predictions.csv
+validation_folds.csv
+reloaded_submission.csv
+
+# Model artifacts and private handoff archives
+*.cbm
+*.joblib
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.zip
+.slide_build/

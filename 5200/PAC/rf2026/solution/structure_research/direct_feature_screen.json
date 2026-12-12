@@ -1,0 +1,6 @@
+{
+  "fold": 0,
+  "score": 492.9578055938265,
+  "best_iteration": 2360,
+  "note": "Single-fold screen; parametric training features generated in-sample by a low-complexity fitted model. Validation uses its disjoint fitted base."
+}
