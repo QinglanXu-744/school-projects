@@ -20,7 +20,6 @@ The final method averages five fold models. The same validation folds were used 
 
 - [Best-submission notebook](notebooks/01_Best_Submission_Report.ipynb): written analysis, feature preparation, final-model code, validation and error analysis.
 - [Other-experiments notebook](notebooks/02_Other_Experiments.ipynb): baselines, LightGBM and CatBoost alternatives, membership splines, blends and candidate-file recipes.
-- [One-slide presentation](presentation/PAC_Presentation.pptx) and [speaking notes](presentation/PAC_Presentation_Speaking_Notes.txt).
 - [Modeling source](rf2026/solution/): the original training, inference, validation and packaging scripts.
 - [Aggregate results](results_summary/): saved model comparisons, configuration metadata and grouped diagnostics.
 

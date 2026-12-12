@@ -1,9 +1,0 @@
-PAC PRESENTATION — APPROXIMATELY 2–3 MINUTES
-
-My project predicts how much each customer will spend over the next twelve months. I trained models on forty thousand labeled customers and generated predictions for ten thousand scoring customers. I evaluated models with root mean squared error, or RMSE, which gives more weight to large prediction errors.
-
-What worked best was comparing models on the same five validation folds. A simple mean prediction had a local RMSE of about seventeen hundred eight dollars. Adding features to Ridge improved this to about nine hundred fifty dollars. The final CatBoost model, averaging five fold models and capping predictions at the training maximum, reached about four hundred fifty-seven dollars. These are local validation results. They are separate from my Kaggle score.
-
-I also learned that adding complexity does not always help. The saved spline models and tested blends did not improve on the selected CatBoost model. Predictions for the highest-spending customers still had larger errors, and the final model tended to underestimate their average spending. I also used the same validation folds repeatedly for model selection, so the reported score may be optimistic.
-
-If I repeated the project, I would keep a separate holdout set untouched until the final evaluation. I would remove feature groups one at a time to measure their contribution and test the spending cap on new validation data. I would examine errors for high spenders earlier because those customers matter to the retailer and contribute strongly to RMSE.

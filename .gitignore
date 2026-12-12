@@ -40,3 +40,6 @@ reloaded_submission.csv
 *.npy
 *.zip
 .slide_build/
+
+# PAC course presentation stays local
+5200/PAC/presentation/

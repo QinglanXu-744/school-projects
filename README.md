@@ -13,7 +13,6 @@ school-projects/
 ├── 5200/
 │   └── PAC/
 │       ├── notebooks/
-│       ├── presentation/
 │       ├── rf2026/solution/
 │       ├── results_summary/
 │       └── README.md
